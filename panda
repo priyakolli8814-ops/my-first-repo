@@ -1,0 +1,1 @@
+In Git, you cannot push uncommitted code directly from your local repository to GitHub using git push.
